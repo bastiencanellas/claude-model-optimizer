@@ -108,4 +108,4 @@ This skill is a usage aid, not a guarantee of output quality. It recommends the 
 
 I am Bastien Canellas. Over the past few months in the San Francisco Bay Area, I spent a lot of time testing AI tools in practice. I now share what I have personally tested and keep testing on LinkedIn to help people adopt these tools concretely.
 
-linkedin.com/in/bastiencanellas
+https://www.linkedin.com/in/bastiencanellas
